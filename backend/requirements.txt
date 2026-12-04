@@ -1,0 +1,13 @@
+pypdf
+python-docx
+chromadb
+groq
+python-dotenv
+fastapi
+uvicorn
+python-multipart
+requests
+pydantic
+httpx
+pytest
+fastembed>=0.3.6
